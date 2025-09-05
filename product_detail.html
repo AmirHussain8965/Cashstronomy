@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cashstronomy - Product Detail</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" 
+        rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="header_section"> 
+        <div class="container">
+            <div class="header_inner_main">
+                <nav class="navbar navbar-expand-lg navbar-dark">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="index.html"><img src="assets/img/logo.svg" alt=""></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+                                <li class="nav-item">
+                                    <a aria-current="page" class="nav-link active" href="index.html">HOME</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="shop.html">Shop</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="order.html">Accessories</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="faq.html">FAQ</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="privacy.html">Privacy Policy</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="checkout.html">CONTACT</a>
+                                </li>
+                            </ul>
+                            <div class="navbtn_main">
+                                <a href="cart.html"><button type="button" class="navbtn"><img src="assets/img/nav1.svg" alt=""></button></a>
+                                <button type="button" class="navbtn"><img src="assets/img/nav2.svg" alt=""></button>
+                                <button type="button" class="navbtn d-none"><img src="assets/img/nav3.svg" alt=""></button>
+                                <a href="/accounts/login.html"><button type="button" class="login_btn">Login</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="shop_hero_section" id="prodet_bg">
+        <div class="container">
+            <div class="shop_hero_txt">
+                <h1>Product Details</h1>
+                <p>Home / Featured Collection / Man / Long Sleeve Button Shirt</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="prodetail_section_one">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                    <div class="prodet_sec1_swiper">
+                        <div class="swiper PD_Swiper2">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="assets/img/pd1.svg" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="assets/img/pd2.svg" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="assets/img/pd3.svg" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="assets/img/pd4.svg" />
+                                </div>
+                            </div>
+                        </div>
+                        <div thumbsSlider="" class="swiper PD_Swiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="assets/img/pd1.svg" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="assets/img/pd2.svg" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="assets/img/pd3.svg" />
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="assets/img/pd4.svg" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                    <div class="prodet_sec1_right_main">
+                        <div class="prodet_right_txt1">
+                            <button>Men’s Clothing</button>
+                            <h1>Long Sleeve Button Shirt</h1>
+                            <div class="prodetail_sec1_rating">
+                                <div class="prodetail_sec1_rating_imgs">
+                                    <img src="assets/img/star2.svg" alt="">
+                                    <img src="assets/img/star2.svg" alt="">
+                                    <img src="assets/img/star2.svg" alt="">
+                                    <img src="assets/img/star2.svg" alt="">
+                                    <img src="assets/img/star2.svg" alt="">
+                                </div>
+                                4.9 <span>(180 Reviews)</span>
+                            </div>
+                            <h5>$50.00 <span>$60.30</span></h5>
+                            <p>A versatile brown buttoned t-shirt crafted for comfort and style. Perfect for casual days or layering up for a refined look.</p>
+                        </div>
+                        <div class="prodet_right_color_select">
+                            <div class="color-container">
+                                <div class="color-label">Color: <span id="selectedColor">Classic Brown</span></div>
+                                <div class="color-options">
+                                    <p data-color="Classic Brown" class="active"><span class="color-circle circle_color1"></span></p>
+                                    <p data-color="Olive Green"><span class="color-circle circle_color2"></span></p>
+                                    <p data-color="Sky Blue"><span class="color-circle circle_color3"></span></p>
+                                    <p data-color="Golden Yellow"><span class="color-circle circle_color4"></span></p>
+                                    <p data-color="Crimson Red"><span class="color-circle circle_color5"></span></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="prodet_right_size_select">
+                            <div class="sizecontainer">
+                                <p>Size: <span id="selectedSize">Small / Regular Fit</span></p> 
+                                <a href="#" class="sizeguide">View Size Guide</a>
+                            </div>
+                            <div class="sizeoptions">
+                                <div class="sizebtn active" data-size="Small / Regular Fit">S</div>
+                                <div class="sizebtn" data-size="Medium / Regular Fit">M</div>
+                                <div class="sizebtn" data-size="Large / Regular Fit">L</div>
+                                <div class="sizebtn disabled" data-size="Extra Large / Regular Fit">XL</div>
+                                <div class="sizebtn" data-size="Double Extra Large / Regular Fit">XXL</div>
+                            </div>
+                        </div>
+                        <p class="pro_det_order_txt">
+                            <img src="assets/img/info.png" alt="">Order in <span>2:43:20</span> to get next day delivery
+                        </p>
+                         <div class="quantitycontainer">
+                            <label class="quantitylabel">Quantity</label>
+                            <div class="quantitybox">
+                               <button class="quantitybtn minus"><i class="bi bi-dash"></i></button>
+                                <span id="quantityvalue">0</span>
+                                <button class="quantitybtn plus"><i class="bi bi-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="pro_det_right_btns">
+                            <button type="button">Buy Now</button>
+                            <a href="#"><img src="assets/img/cart.svg" alt=""></a>
+                        </div>
+                        <div class="prodet_right_last_text_main">
+                            <p>SKU: <span>GTAH83HDAJ9</span></p>
+                            <p>Tags: <span>Men / Shirt / Premium</span></p>
+                            <p>Share: <a href="#">Facebook</a><a href="#">Instagram</a><a href="#">Twitter</a><a href="#">YouTube</a><a href="#">TikTok </a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="prodet_section_two">
+        <div class="container">
+            <div class="prodet_sec2_tabs_main">
+                <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="pills-pdtab1-tab" data-bs-toggle="pill" data-bs-target="#pills-pdtab1" type="button" role="tab" aria-controls="pills-pdtab1" aria-selected="true">Description</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-pdtab2-tab" data-bs-toggle="pill" data-bs-target="#pills-pdtab2" type="button" role="tab" aria-controls="pills-pdtab2" aria-selected="false">Additional Information</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="pills-pdtab3-tab" data-bs-toggle="pill" data-bs-target="#pills-pdtab3" type="button" role="tab" aria-controls="pills-pdtab3" aria-selected="false">Ratings & Reviews</button>
+                    </li>
+                </ul>
+                <div class="tab-content" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="pills-pdtab1" role="tabpanel" aria-labelledby="pills-pdtab1-tab" tabindex="0">
+                    <div class="prodet_sec2_tab_body">
+                        <p>This brown buttoned t-shirt combines timeless style with everyday comfort. Made from soft, breathable fabric, it’s perfect for all-day wear while maintaining a polished, modern edge. The subtle button detailing adds a touch of sophistication, making it suitable for both casual and semi-formal settings.</p>
+                        <ul>
+                            <li>Premium cotton blend for softness and durability</li>
+                            <li>Stylish front button detailing for a refined touch</li>
+                            <li>Breathable, lightweight fabric ideal for year-round wear</li>
+                            <li>Tailored fit for a flattering silhouette</li>
+                            <li>Easy to style with jeans, chinos, or layered under jackets</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="pills-pdtab2" role="tabpanel" aria-labelledby="pills-pdtab2-tab" tabindex="0">...</div>
+                <div class="tab-pane fade" id="pills-pdtab3" role="tabpanel" aria-labelledby="pills-pdtab3-tab" tabindex="0">...</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="prodet_section_three">
+        <div class="container">
+            <div class="my_title_main justify-content-center">
+                <div class="my_title_inner text-center" id="my_title_inner2">
+                    <span>Featured This Week</span>
+                    <h1>Your Might Also Like</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-12">
+                    <div class="home_sec3_card_body">
+                        <div class="home_sec1_card_img">
+                            <img src="assets/img/pdl1.svg" alt="...">
+                        </div>
+                        <div class="home_sec3_txt_div">
+                            <h5>Long Sleeve Button Shirt</h5>
+                            <p>$50.00</p>
+                        </div>
+                        <p class="sec3_card_rating"><img src="assets/img/star2.svg" alt=""> 4.9 <span>(180 Reviews)</span></p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-12">
+                    <div class="home_sec3_card_body">
+                        <div class="home_sec1_card_img">
+                            <img src="assets/img/pdl2.svg" alt="...">
+                        </div>
+                        <div class="home_sec3_txt_div">
+                            <h5>Elemental Coat</h5>
+                            <p>$50.00</p>
+                        </div>
+                        <p class="sec3_card_rating"><img src="assets/img/star2.svg" alt=""> 4.9 <span>(180 Reviews)</span></p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-12">
+                    <div class="home_sec3_card_body">
+                        <div class="home_sec1_card_img">
+                            <img src="assets/img/pdl3.svg" alt="...">
+                        </div>
+                        <div class="home_sec3_txt_div">
+                            <h5>Streamline Jersey</h5>
+                            <p>$50.00</p>
+                        </div>
+                        <p class="sec3_card_rating"><img src="assets/img/star2.svg" alt=""> 4.9 <span>(180 Reviews)</span></p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-12">
+                    <div class="home_sec3_card_body">
+                        <div class="home_sec1_card_img">
+                            <img src="assets/img/pdl4.svg" alt="...">
+                        </div>
+                        <div class="home_sec3_txt_div">
+                            <h5>NYC Basic Tee</h5>
+                            <p>$50.00</p>
+                        </div>
+                        <p class="sec3_card_rating"><img src="assets/img/star2.svg" alt=""> 4.9 <span>(180 Reviews)</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <section class="get_lattest_section">
+        <div class="container">
+            <div class="get_lattest_inner">
+                <h3>Get The Latest Trends First</h3>
+                <input type="text" placeholder="Enter Your Email">
+                <div class="get_lattest_links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">TikTok </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="footer_section">
+        <div class="container">
+            <div class="footer_top_txt_main">
+                <div class="footer_top_txt_inner">
+                    <h5>Your Next Look Starts Here</h5>
+                    <h1>Shop the latest collections and own the season.</h1>
+                </div>
+                <div class="footer_top_btns">
+                    <button type="button">Shop Now <i class="bi bi-arrow-right"></i></button>
+                    <button type="button">Join the Club</button>
+                </div>
+            </div>
+            <div class="footer_second_main">
+                <div class="row justify-content-between">
+                    <div class="col-lg-3 col-md-4 col-sm-12">
+                        <div class="footer_sec_txt1">
+                            <img src="assets/img/logo2.svg" alt="">
+                            <p>We are a fashion-forward brand dedicated to bringing you timeless designs and modern trends. From everyday essentials to statement pieces.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-8 col-md-8 col-sm-12">
+                        <div class="row">
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                <div class="footer_links_inner">
+                                    <h5>Shop</h5>
+                                    <a href="#">New Arrivals</a>
+                                    <a href="#">Best Sellers</a>
+                                    <a href="#">Men’s Collection</a>
+                                    <a href="#">Women’s Collection</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6 col-sm-6">
+                                 <div class="footer_links_inner">
+                                    <h5>Customer Care</h5>
+                                    <a href="#">Contact Us</a>
+                                    <a href="shop.html">Shipping & Returns</a>
+                                    <a href="#">Size Guide</a>
+                                    <a href="faq.html">FAQs</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 col-sm-6">
+                                 <div class="footer_links_inner">
+                                    <h5>About</h5>
+                                    <a href="#">Our Story</a>
+                                    <a href="#">Sustainability</a>
+                                    <a href="#">Careers</a>
+                                    <a href="#">Press</a>
+                                </div>
+                            </div>
+                            <div class="col-lg-2 col-md-6 col-sm-6">
+                                 <div class="footer_links_inner">
+                                    <h5>Follow Us</h5>
+                                    <a href="#">Facebook</a>
+                                    <a href="#">Twitter</a>
+                                    <a href="#">Instagram</a>
+                                    <a href="#">TikTok</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_last_main">
+                <p>© 2024 CashstronomyClo. All rights reserved.</p>
+                <div class="footer_last_inner">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1200,
+        });
+    </script>
+
+      <script>
+        var swiper = new Swiper(".PD_Swiper", {
+            loop: true,
+            spaceBetween: 10,
+            slidesPerView: 4,
+            freeMode: true,
+            watchSlidesProgress: true,
+        });
+        var swiper2 = new Swiper(".PD_Swiper2", {
+            loop: true,
+            spaceBetween: 10,
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            thumbs: {
+                swiper: swiper,
+            },
+        });
+  </script>
+    
+</body>
+</html>
